@@ -1,0 +1,14 @@
+[project]
+name = "diskrep-cli"
+version = "0.2.0"
+description = "Summarize disk usage for the direct children of a directory."
+authors = [{ name = "Evan Bryant" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+readme = "README.md"
+
+[project.scripts]
+diskrep = "diskrep.cli:main"
+
+[tool.setuptools]
+packages = ["diskrep"]
